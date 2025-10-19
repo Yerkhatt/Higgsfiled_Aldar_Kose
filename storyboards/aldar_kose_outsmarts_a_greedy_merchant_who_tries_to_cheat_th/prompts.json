@@ -1,0 +1,32 @@
+[
+  {
+    "slot": "IMAGE 1",
+    "prompt": "Aldar Kose, young man with topknot hairstyle, orange tunic, brown vest, farmers whispering worriedly in busy village market square, animated 3D cartoon, simplified features, warm colors, stylized design",
+    "negative_prompt": "photorealistic, realistic, detailed textures, complex geometry, multiple characters, blurry, distorted, low quality"
+  },
+  {
+    "slot": "IMAGE 2",
+    "prompt": "Aldar Kose, young man with topknot hairstyle, orange tunic, brown vest, approaching merchant’s stall, questioning goods with sly smile, animated 3D cartoon, simplified features, warm colors, stylized design",
+    "negative_prompt": "photorealistic, realistic, detailed textures, complex geometry, multiple characters, blurry, distorted, low quality"
+  },
+  {
+    "slot": "IMAGE 3",
+    "prompt": "Aldar Kose, young man with topknot hairstyle, orange tunic, brown vest, gathering farmers around fire, sharing clever plan, animated 3D cartoon, simplified features, warm colors, stylized design",
+    "negative_prompt": "photorealistic, realistic, detailed textures, complex geometry, multiple characters, blurry, distorted, low quality"
+  },
+  {
+    "slot": "IMAGE 4",
+    "prompt": "Aldar Kose, young man with topknot hairstyle, orange tunic, brown vest, presenting large wrapped bundle to eager merchant, animated 3D cartoon, simplified features, warm colors, stylized design",
+    "negative_prompt": "photorealistic, realistic, detailed textures, complex geometry, multiple characters, blurry, distorted, low quality"
+  },
+  {
+    "slot": "IMAGE 5",
+    "prompt": "Aldar Kose, young man with topknot hairstyle, orange tunic, brown vest, merchant agreeing to lower prices, villagers cheering, animated 3D cartoon, simplified features, warm colors, stylized design",
+    "negative_prompt": "photorealistic, realistic, detailed textures, complex geometry, multiple characters, blurry, distorted, low quality"
+  },
+  {
+    "slot": "IMAGE 6",
+    "prompt": "Aldar Kose, young man with topknot hairstyle, orange tunic, brown vest, walking through lively market, villagers celebrating victory, animated 3D cartoon, simplified features, warm colors, stylized design",
+    "negative_prompt": "photorealistic, realistic, detailed textures, complex geometry, multiple characters, blurry, distorted, low quality"
+  }
+]

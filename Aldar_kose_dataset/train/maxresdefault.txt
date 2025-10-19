@@ -1,0 +1,3 @@
+Prompt for Stable Diffusion fine-tuning:
+
+"Aldar Kose, the clever Kazakh folklore hero, depicted as a youthful, expressive character with a bright, mischievous smile and twinkling eyes. He wears a rustic, patched orange tunic belted at the waist, patched trousers, and simple shoes, embodying a humble but resourceful look. His short black hair is neatly combed back. The setting is a lush, vibrant forest with dense green foliage and fallen tree branches, illuminated by soft natural light filtering through the canopy. The mood is lively and playful, capturing Aldar Kose's cunning and spirited nature in a dynamic pose, inviting adventure and wit."
